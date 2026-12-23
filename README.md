@@ -30,31 +30,25 @@ Solarized, Synthwave '84 (`synthwave`), Tokyo Night.
 
 ## Install
 
-### As a plugin (opt-in, recommended)
+### As a plugin (recommended)
 
-The repository is also a Tern plugin. It bundles the themes and copies only
-the ones you choose into Tern's `themes` folder — nothing appears in the
-Appearance picker until you install a set or a single theme.
+The repository is also a Tern plugin. While the plugin is enabled, it copies
+all bundled themes into Tern's `themes` folder, so they appear in
+**Settings › Appearance › Theme** and **Change theme…** (`Ctrl+Shift+M` /
+`⌃⌘T`) alongside built-ins and other custom themes.
 
 ```sh
 tern plugin install github.com/ali6parmak/tern-color-palette
 ```
 
 (or `tern plugin install /path/to/tern-color-palette` for a local checkout).
-Open the command palette (`Ctrl+Shift+P` / `⌘K`) and search for **Tern Color
-Palette**:
+The plugin is enabled when installed; if it is switched off in **Settings ›
+Plugins**, switch it on. Its themes show up within about a second.
 
-- **Manage themes…** — one picker listing sets (install/remove OpenCode
-  presets, character palettes, or everything) and all 51 themes with their
-  installed state. Pick a row to install it; pick an installed theme again to
-  remove it. The manager reopens until you press Esc.
-- **Install all themes** — bulk install.
-- **Remove all installed themes** — deletes only the files this plugin owns.
-
-Installed themes appear in **Settings › Appearance › Theme** and **Change
-theme…** (`Ctrl+Shift+M` / `⌃⌘T`) like any other custom theme. The plugin
-records which files it wrote and refuses to overwrite or delete a theme file
-with the same name that it did not create.
+Turning the plugin off in **Settings › Plugins** (or removing it) deletes only
+the theme files it copied; a theme file with the same name that it did not
+write is left alone. If the plugin is removed while Tern is not running, the
+copied files may remain in the themes folder until deleted manually.
 
 ### Manually (raw files)
 
@@ -79,8 +73,7 @@ automatically (`dark-genshin-night.json` shows as *Genshin Night*).
 
 Theme files are `<appearance>-<id>.json` (Tern's two-look naming): themes
 with both looks have two files sharing an id; single-look themes have only
-the one they support. `palettes.json` lists every bundled theme and the two
-sets for the plugin.
+the one they support.
 
 ## How the palettes are mapped
 

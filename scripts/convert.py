@@ -611,7 +611,7 @@ def title_for(theme_id: str) -> str:
 def collect(source: Path) -> list[dict]:
     themes: list[dict] = []
     seen: set[str] = set()
-    for directory, group_id in (
+    for directory, source_group in (
         (source / "src" / "themes", "presets"),
         (source / "src" / "custom-presets", "characters"),
     ):
@@ -620,7 +620,7 @@ def collect(source: Path) -> list[dict]:
             theme_id = path.stem
             if theme_id == "MANIFEST":
                 continue
-            if group_id == "presets" and theme_id in BUILTIN_EQUIVALENTS:
+            if source_group == "presets" and theme_id in BUILTIN_EQUIVALENTS:
                 continue
             if theme_id in seen:
                 raise ValueError(f"{path}: duplicate theme id {theme_id}")
@@ -634,35 +634,11 @@ def collect(source: Path) -> list[dict]:
                         "id": theme_id,
                         "appearance": appearance,
                         "title": title,
-                        "group": group_id,
                         "source": str(path.relative_to(source)),
                         "theme": theme,
                     }
                 )
     return themes
-
-
-def catalog_for(themes: list[dict]) -> dict:
-    groups = [
-        {"id": "presets", "title": "OpenCode presets", "themes": []},
-        {"id": "characters", "title": "Character palettes", "themes": []},
-    ]
-    by_id: dict[str, dict] = {}
-    for group in groups:
-        for entry in themes:
-            if entry["group"] != group["id"]:
-                continue
-            record = by_id.get(entry["id"])
-            if record is None:
-                record = {
-                    "id": entry["id"],
-                    "title": entry["title"],
-                    "files": [],
-                }
-                by_id[entry["id"]] = record
-                group["themes"].append(record)
-            record["files"].append(f"{entry['appearance']}-{entry['id']}.json")
-    return {"groups": groups}
 
 
 def main() -> int:
@@ -680,11 +656,7 @@ def main() -> int:
     for entry in themes:
         target = args.out / f"{entry['appearance']}-{entry['id']}.json"
         target.write_text(json.dumps(entry["theme"], indent=2, ensure_ascii=False) + "\n")
-    catalog_path = args.out.parent / "palettes.json"
-    catalog_path.write_text(json.dumps(catalog_for(themes), indent=2, ensure_ascii=False) + "\n")
-
     print(f"wrote {len(themes)} theme looks across {len({t['id'] for t in themes})} themes to {args.out}")
-    print(f"wrote {catalog_path}")
     return 0
 
 
