@@ -1,0 +1,394 @@
+{
+  "groups": [
+    {
+      "id": "presets",
+      "title": "OpenCode presets",
+      "themes": [
+        {
+          "id": "amoled",
+          "title": "Amoled",
+          "files": [
+            "dark-amoled.json",
+            "light-amoled.json"
+          ]
+        },
+        {
+          "id": "aura",
+          "title": "Aura",
+          "files": [
+            "dark-aura.json"
+          ]
+        },
+        {
+          "id": "ayu",
+          "title": "Ayu",
+          "files": [
+            "dark-ayu.json"
+          ]
+        },
+        {
+          "id": "carbonfox",
+          "title": "Carbonfox",
+          "files": [
+            "dark-carbonfox.json",
+            "light-carbonfox.json"
+          ]
+        },
+        {
+          "id": "catppuccin-frappe",
+          "title": "Catppuccin Frappe",
+          "files": [
+            "dark-catppuccin-frappe.json"
+          ]
+        },
+        {
+          "id": "catppuccin-macchiato",
+          "title": "Catppuccin Macchiato",
+          "files": [
+            "dark-catppuccin-macchiato.json"
+          ]
+        },
+        {
+          "id": "cobalt2",
+          "title": "Cobalt2",
+          "files": [
+            "dark-cobalt2.json",
+            "light-cobalt2.json"
+          ]
+        },
+        {
+          "id": "cursor",
+          "title": "Cursor",
+          "files": [
+            "dark-cursor.json",
+            "light-cursor.json"
+          ]
+        },
+        {
+          "id": "everforest",
+          "title": "Everforest",
+          "files": [
+            "dark-everforest.json",
+            "light-everforest.json"
+          ]
+        },
+        {
+          "id": "flexoki",
+          "title": "Flexoki",
+          "files": [
+            "dark-flexoki.json",
+            "light-flexoki.json"
+          ]
+        },
+        {
+          "id": "kanagawa",
+          "title": "Kanagawa",
+          "files": [
+            "dark-kanagawa.json",
+            "light-kanagawa.json"
+          ]
+        },
+        {
+          "id": "lucent-orng",
+          "title": "Lucent Orng",
+          "files": [
+            "dark-lucent-orng.json",
+            "light-lucent-orng.json"
+          ]
+        },
+        {
+          "id": "material",
+          "title": "Material",
+          "files": [
+            "dark-material.json",
+            "light-material.json"
+          ]
+        },
+        {
+          "id": "matrix",
+          "title": "Matrix",
+          "files": [
+            "dark-matrix.json",
+            "light-matrix.json"
+          ]
+        },
+        {
+          "id": "mercury",
+          "title": "Mercury",
+          "files": [
+            "dark-mercury.json",
+            "light-mercury.json"
+          ]
+        },
+        {
+          "id": "nightowl",
+          "title": "Nightowl",
+          "files": [
+            "dark-nightowl.json"
+          ]
+        },
+        {
+          "id": "oc-2",
+          "title": "Oc 2",
+          "files": [
+            "dark-oc-2.json",
+            "light-oc-2.json"
+          ]
+        },
+        {
+          "id": "onedarkpro",
+          "title": "Onedarkpro",
+          "files": [
+            "dark-onedarkpro.json",
+            "light-onedarkpro.json"
+          ]
+        },
+        {
+          "id": "opencode",
+          "title": "Opencode",
+          "files": [
+            "dark-opencode.json",
+            "light-opencode.json"
+          ]
+        },
+        {
+          "id": "orng",
+          "title": "Orng",
+          "files": [
+            "dark-orng.json",
+            "light-orng.json"
+          ]
+        },
+        {
+          "id": "osaka-jade",
+          "title": "Osaka Jade",
+          "files": [
+            "dark-osaka-jade.json",
+            "light-osaka-jade.json"
+          ]
+        },
+        {
+          "id": "palenight",
+          "title": "Palenight",
+          "files": [
+            "dark-palenight.json",
+            "light-palenight.json"
+          ]
+        },
+        {
+          "id": "shadesofpurple",
+          "title": "Shadesofpurple",
+          "files": [
+            "dark-shadesofpurple.json",
+            "light-shadesofpurple.json"
+          ]
+        },
+        {
+          "id": "vercel",
+          "title": "Vercel",
+          "files": [
+            "dark-vercel.json",
+            "light-vercel.json"
+          ]
+        },
+        {
+          "id": "vesper",
+          "title": "Vesper",
+          "files": [
+            "dark-vesper.json",
+            "light-vesper.json"
+          ]
+        },
+        {
+          "id": "zenburn",
+          "title": "Zenburn",
+          "files": [
+            "dark-zenburn.json",
+            "light-zenburn.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "characters",
+      "title": "Character palettes",
+      "themes": [
+        {
+          "id": "cyberpunk-2077",
+          "title": "Cyberpunk 2077",
+          "files": [
+            "dark-cyberpunk-2077.json"
+          ]
+        },
+        {
+          "id": "dc-comics",
+          "title": "Dc Comics",
+          "files": [
+            "dark-dc-comics.json"
+          ]
+        },
+        {
+          "id": "disney",
+          "title": "Disney",
+          "files": [
+            "light-disney.json"
+          ]
+        },
+        {
+          "id": "doraemon",
+          "title": "Doraemon",
+          "files": [
+            "light-doraemon.json"
+          ]
+        },
+        {
+          "id": "dragon-ball",
+          "title": "Dragon Ball",
+          "files": [
+            "light-dragon-ball.json"
+          ]
+        },
+        {
+          "id": "evangelion-day",
+          "title": "Evangelion Day",
+          "files": [
+            "light-evangelion-day.json"
+          ]
+        },
+        {
+          "id": "evangelion",
+          "title": "Evangelion",
+          "files": [
+            "dark-evangelion.json"
+          ]
+        },
+        {
+          "id": "genshin-night",
+          "title": "Genshin Night",
+          "files": [
+            "dark-genshin-night.json"
+          ]
+        },
+        {
+          "id": "genshin",
+          "title": "Genshin",
+          "files": [
+            "light-genshin.json"
+          ]
+        },
+        {
+          "id": "harry-potter",
+          "title": "Harry Potter",
+          "files": [
+            "dark-harry-potter.json"
+          ]
+        },
+        {
+          "id": "hello-kitty",
+          "title": "Hello Kitty",
+          "files": [
+            "light-hello-kitty.json"
+          ]
+        },
+        {
+          "id": "kuromi",
+          "title": "Kuromi",
+          "files": [
+            "light-kuromi.json"
+          ]
+        },
+        {
+          "id": "lego",
+          "title": "Lego",
+          "files": [
+            "light-lego.json"
+          ]
+        },
+        {
+          "id": "mario-night",
+          "title": "Mario Night",
+          "files": [
+            "dark-mario-night.json"
+          ]
+        },
+        {
+          "id": "mario",
+          "title": "Mario",
+          "files": [
+            "light-mario.json"
+          ]
+        },
+        {
+          "id": "marvel",
+          "title": "Marvel",
+          "files": [
+            "dark-marvel.json"
+          ]
+        },
+        {
+          "id": "naruto-night",
+          "title": "Naruto Night",
+          "files": [
+            "dark-naruto-night.json"
+          ]
+        },
+        {
+          "id": "naruto",
+          "title": "Naruto",
+          "files": [
+            "light-naruto.json"
+          ]
+        },
+        {
+          "id": "one-piece",
+          "title": "One Piece",
+          "files": [
+            "light-one-piece.json"
+          ]
+        },
+        {
+          "id": "pokemon",
+          "title": "Pokemon",
+          "files": [
+            "dark-pokemon.json"
+          ]
+        },
+        {
+          "id": "sailor-moon",
+          "title": "Sailor Moon",
+          "files": [
+            "light-sailor-moon.json"
+          ]
+        },
+        {
+          "id": "star-wars",
+          "title": "Star Wars",
+          "files": [
+            "dark-star-wars.json"
+          ]
+        },
+        {
+          "id": "transformers",
+          "title": "Transformers",
+          "files": [
+            "dark-transformers.json"
+          ]
+        },
+        {
+          "id": "ultraman",
+          "title": "Ultraman",
+          "files": [
+            "dark-ultraman.json"
+          ]
+        },
+        {
+          "id": "zelda",
+          "title": "Zelda",
+          "files": [
+            "light-zelda.json"
+          ]
+        }
+      ]
+    }
+  ]
+}
