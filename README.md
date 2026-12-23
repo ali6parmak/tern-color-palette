@@ -30,6 +30,34 @@ Solarized, Synthwave '84 (`synthwave`), Tokyo Night.
 
 ## Install
 
+### As a plugin (opt-in, recommended)
+
+The repository is also a Tern plugin. It bundles the themes and copies only
+the ones you choose into Tern's `themes` folder — nothing appears in the
+Appearance picker until you install a set or a single theme.
+
+```sh
+tern plugin install github.com/ali6parmak/tern-color-palette
+```
+
+(or `tern plugin install /path/to/tern-color-palette` for a local checkout).
+Open the command palette (`Ctrl+Shift+P` / `⌘K`) and search for **Tern Color
+Palette**:
+
+- **Manage themes…** — one picker listing sets (install/remove OpenCode
+  presets, character palettes, or everything) and all 51 themes with their
+  installed state. Pick a row to install it; pick an installed theme again to
+  remove it. The manager reopens until you press Esc.
+- **Install all themes** — bulk install.
+- **Remove all installed themes** — deletes only the files this plugin owns.
+
+Installed themes appear in **Settings › Appearance › Theme** and **Change
+theme…** (`Ctrl+Shift+M` / `⌃⌘T`) like any other custom theme. The plugin
+records which files it wrote and refuses to overwrite or delete a theme file
+with the same name that it did not create.
+
+### Manually (raw files)
+
 Copy the theme files into Tern's `themes` folder (create it if it does not
 exist — Tern does not create it for you):
 
@@ -45,14 +73,14 @@ Paths on other platforms:
 - Any platform with `TERN_CONFIG_DIR`: `$TERN_CONFIG_DIR/themes/`
 
 Tern watches the folder live: new files show up in about a second. Open
-**Settings › Appearance › Theme**, press **Change theme…** (`Ctrl+Shift+M` on
-Linux/Windows, `⌃⌘T` on macOS), or run `tern theme "<name>"`. Dark and light
-looks of one theme are paired automatically (`dark-genshin-night.json` shows
-as *Genshin Night*).
+**Settings › Appearance › Theme**, press **Change theme…**, or run
+`tern theme "<name>"`. Dark and light looks of one theme are paired
+automatically (`dark-genshin-night.json` shows as *Genshin Night*).
 
 Theme files are `<appearance>-<id>.json` (Tern's two-look naming): themes
 with both looks have two files sharing an id; single-look themes have only
-the one they support.
+the one they support. `palettes.json` lists every bundled theme and the two
+sets for the plugin.
 
 ## How the palettes are mapped
 

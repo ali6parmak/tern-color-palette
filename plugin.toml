@@ -1,0 +1,7 @@
+schema = 1
+id = "tern-color-palette"
+name = "Tern Color Palette"
+version = "0.1.0"
+description = "Optional themes ported from dsh-opencode-palette."
+icon = "sparkle"
+window = "window.luau"
